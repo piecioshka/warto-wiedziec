@@ -129,7 +129,7 @@
 
 * https://github.com/mermaid-js/mermaid — Generowanie diagramów na podstawie prostej
     składni — piękne! Zdecydowanie lepsze niż https://github.com/bramp/js-sequence-diagrams
-    (moja wersja: https://piecioshka.github.io/uml-sequence/)
+    (moja wersja: https://web.archive.org/web/20200911195849/https://piecioshka.github.io/uml-sequence/)
 
 ## Warto wiedzieć - 2019/11/07
 
@@ -399,7 +399,7 @@
 ## Warto wiedzieć - 2018/12/06
 
 * https://github.com/bibixx/warsawjs-fullstack-london-2018-quiz - Sprawdź się! Rozwiąż 2 zadania. Cel to testy świecące na zielono!
-* https://github.com/mszewcz/safe-subscribe - Dbasz o optymalizację w swojej aplikacji Angularowej? Skorzystaj z mocy safeSubscribe-a który przy destroyu komponentu odsubskrybuje wszystkie subskrypcje!
+* https://web.archive.org/web/20210124071747/https://github.com/mszewcz/safe-subscribe - Dbasz o optymalizację w swojej aplikacji Angularowej? Skorzystaj z mocy safeSubscribe-a który przy destroyu komponentu odsubskrybuje wszystkie subskrypcje!
 
 ## Warto wiedzieć - 2018/11/29
 
@@ -487,7 +487,7 @@
 
 ## Warto wiedzieć - 2018/07/12
 
-* https://google-webfonts-helper.herokuapp.com/ - Bądź PRO! Korzystaj z fontu w trybie offline!
+* https://gwfh.mranftl.com/fonts - Bądź PRO! Korzystaj z fontu w trybie offline!
 
 ## Warto wiedzieć - 2018/07/05
 
@@ -713,7 +713,7 @@
 
 ## Warto wiedzieć - 2017/07/20
 
-* http://simplyaccessible.com/article/bulletproof-headings/ - Czy może być więcej niż jeden nagłówek h1 na stronie?
+* https://web.archive.org/web/20190515132611/http://simplyaccessible.com/article/bulletproof-headings/ - Czy może być więcej niż jeden nagłówek h1 na stronie?
 * https://github.com/greg-dev/clean-code-javascript-pl - Zasady mistrzów czystego kodu w kontekście języka JavaScript
 * https://github.com/jgthms/bulma/ - Prosty framework CSS
 
@@ -731,7 +731,7 @@
 
 ## Warto wiedzieć - 2017/06/22
 
-* http://simplyaccessible.com/article/accessible-forms-angular/ - Wskazówki jak tworzyć formularze w Angularze zachowując zasady Dostępności
+* https://web.archive.org/web/20170629173746/http://simplyaccessible.com/article/accessible-forms-angular/ - Wskazówki jak tworzyć formularze w Angularze zachowując zasady Dostępności
 
 ## Warto wiedzieć - 2017/06/15
 
@@ -767,7 +767,7 @@
 * http://www.polskifrontend.pl/ - Najciekawsze polskie blogi w jednym miejscu!
 * https://piecioshka.pl/blog/2017/04/15/dziedziczenie-obiektow-w-javascript-bez-uzycia-klas.html - Jak łączyć obiekty w JavaScript?
 * http://poznajprogramowanie.pl/jak-poradzic-sobie-z-pustym-cv/ - Idziesz na pierwszą rozmowę rekrutacyjną. Przeczytaj ten wpis!
-* https://programajster.pl/2017/04/30/dobre-praktyki-css/ - Kilka porad o tym jak pisać CSS
+* Kilka porad o tym jak pisać CSS _(strona już nie istnieje)_
 
 ## Warto wiedzieć - 2017/04/27
 
@@ -775,12 +775,12 @@
 
 ## Warto wiedzieć - 2017/04/20 - Security
 
-* https://typeofweb.com/2016/09/11/innerhtml-furtka-do-xss/ - Testujesz swój kod pod kątem bezpieczeństwa?
+* https://pl.typeofweb.com/innerhtml-furtka-do-xss - Testujesz swój kod pod kątem bezpieczeństwa?
 * https://alf.nu/alert1 - Gra polegająca na obejściu zabezpieczeń przed XSS (uwaga wciągające!)
 
 ## Warto wiedzieć - 2017/04/13 (14)
 
-* https://typeofweb.com/2016/11/25/czytelny-kod/ - Świetny artykuł o problemie "czytelności" kodu.
+* https://web.archive.org/web/20171114020450/https://typeofweb.com/2016/11/25/czytelny-kod/ - Świetny artykuł o problemie "czytelności" kodu.
 * https://github.com/insites/cookieconsent - Uniwersalne rozwiązanie na pokazanie użytkownikowi strony komunikatu z akceptacją wykorzystania ciasteczek.
 * https://alf.nu/ReturnTrue - Kolejne edukacyjne narzędzie, w którym wcielasz się w programistę, który piszę taki kod, który zawsze zwraca true.
 
@@ -863,7 +863,7 @@
 
 * https://github.com/zaiste/kulfon - Narzędzia do budowania statycznych stron.
 * https://github.com/chancejs/chancejs - Generator dowolnego stringu, np. kodu pocztowego, paragrafu, avatara.
-* https://nodesecurity.io/opensource - Przebadaj swoją paczkę pod kątem bezpieczeństwa.
+* https://docs.npmjs.com/cli/commands/npm-audit/ - Przebadaj swoją paczkę pod kątem bezpieczeństwa.
 
 ## Warto wiedzieć - 2016/12/08
 
@@ -874,7 +874,7 @@
 ## Warto wiedzieć - 2016/12/01
 
 * http://npms.io - Świetna wyszukiwarka paczek w npm.
-* http://npmsearch.com - Prosta i szybka wyszukiwarka paczek w npm.
+* https://web.archive.org/web/20180105050201/http://npmsearch.com - Prosta i szybka wyszukiwarka paczek w npm.
 * http://npmjs.com - Domyślna wyszukiwarka paczek w npm.
 
 ## Warto wiedzieć - 2016/11/24
@@ -900,9 +900,9 @@
 ## Warto wiedzieć - 2016/10/27
 
 * https://github.com/mozilla/Fira - Jeśli ktoś chce używać fontu "Fira Sans" na swojej stronie (lepsze źródło niż http://fonts.googleapis.com/css?family=Fira+Sans)
-* http://stateofjs.com/2016/frontend/ - Co słychać ciekawego we Front-endzie?
+* https://web.archive.org/web/20171201092425/http://stateofjs.com/2016/frontend/ - Co słychać ciekawego we Front-endzie?
 * https://github.com/arendjr/selectivity - Stworzenie nowego selectbox-a z tą biblioteką będzie przyjemniejsze.
-* https://github.com/tlackemann/minimize-bundle-js-size - Jak zredukować wielkość naszego pliku bundle.js?
+* https://web.archive.org/web/20240815191610/https://github.com/tlackemann/minimize-bundle-js-size - Jak zredukować wielkość naszego pliku bundle.js?
 
 ## Warto wiedzieć - 2016/10/20 — WarsawJS Meetup
 
@@ -963,7 +963,7 @@
 
 ## Warto wiedzieć - 2016/07/28
 
-* http://rendfall.pl/dont-close-me-now/ - Masz problem z przypadkowym zamknięciem przeglądarki? Ta aplikacja ochroni Cię przed przypadkowym ALT+F4!
+* Masz problem z przypadkowym zamknięciem przeglądarki? Ta aplikacja ochroni Cię przed przypadkowym ALT+F4! _(strona już nie istnieje)_
 * https://github.com/felixge/node-memory-leak-tutorial - Jak znaleźć MEMORY LEAK w Node.js?
 * https://rainsoft.io/must-know-details-about-es2016-features/ - Opis nowości w nowej specyfikacji ES2016
 
@@ -1027,24 +1027,24 @@
 
 * https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9 - Świetny manual o podstawach webpacka.
 * https://rrrepo.co/repo/webdesign - Ogromna pokategoryzowana baza interesujących źródeł.
-* http://thatjsdude.com/interview/ - Lista pytań pomocnych podczas rozmowy rekrutacyjnej na JS Developera.
+* https://web.archive.org/web/20171231190638/http://thatjsdude.com/interview/ - Lista pytań pomocnych podczas rozmowy rekrutacyjnej na JS Developera.
 
 ## Warto wiedzieć - 2016/05/05
 
-* http://cezarywalenciuk.pl/blog/programing/post/design-principles-zasady-projektowe-stosowane-we-wzorcach - Kilka słów o wzorcach projektowych.
+* https://web.archive.org/web/20190920055818/http://cezarywalenciuk.pl/blog/programing/post/design-principles-zasady-projektowe-stosowane-we-wzorcach - Kilka słów o wzorcach projektowych.
 * https://github.com/sahat/hackathon-starter - Jeśli ktoś udziela się hackathona to warto zapoznać się z tym projektem.
 * http://sekurak.pl/ukryte-katalogi-i-pliki-jako-zrodlo-informacji-o-aplikacjach-internetowych/ - Pamiętajcie o nie kopiowaniu na serwer projektu, tylko aplikację!
 
 ## Warto wiedzieć - 2016/04/28
 
-* https://github.com/marufsiddiqui/Books - Projekt zawierający książki (na jakiej zasadzie to działa? trudno powiedzieć)
+* https://web.archive.org/web/20160212004306/https://github.com/marufsiddiqui/Books - Projekt zawierający książki (na jakiej zasadzie to działa? trudno powiedzieć)
 * https://github.com/kentcdodds/cross-env - Jeśli masz problem ze zmiennymi środowiskowymi na Windowsie to użyj tej paczki!
-* http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/ - Mnóstwo wskazówek odnośnie korzystania z `npm run-scripts`.
+* https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/ - Mnóstwo wskazówek odnośnie korzystania z `npm run-scripts`.
 
 ## Warto wiedzieć - 2016/04/23
 
 * https://github.com/sindresorhus/awesome-npm - Lista wskazówek podczas pracy z npm.
-* http://bd90.pl/konsola-git-bash-w-programie-php-storm/ - Konkretny artykuł opisujący sposób konfiguracji terminala w PHPStorm pod systemem Windows?
+* https://web.archive.org/web/20160802172904/http://bd90.pl/konsola-git-bash-w-programie-php-storm/ - Konkretny artykuł opisujący sposób konfiguracji terminala w PHPStorm pod systemem Windows?
 * https://piecioshka.pl/blog/2016/04/16/definicje-testow.html - Artykuł opisujący podstawowe 6 typów testów w Inżynierii Oprogramowania.
 
 ## Warto wiedzieć - 2016/04/14
@@ -1076,9 +1076,9 @@
 ## Warto wiedzieć - 2016/03/03
 
 * https://curiosity-driven.org/amd-loader-with-promises - Twój własny `module loader` w kilkudziesięciu linijkach
-* http://github.hubspot.com/shepherd/docs/welcome/ - Narzędzie opisujące wybrane element na stronie w postaci kreatora
-* http://www.thatjsdude.com/interview/js1.html - Pytania na rekrutację dla JavaScript developera
-* http://www.thatjsdude.com/interview/js2.html - Druga część pytań.
+* https://www.shepherdjs.dev/ - Narzędzie opisujące wybrane element na stronie w postaci kreatora
+* https://web.archive.org/web/20180102230100/http://www.thatjsdude.com/interview/js1.html - Pytania na rekrutację dla JavaScript developera
+* https://web.archive.org/web/20171222143556/http://www.thatjsdude.com/interview/js2.html - Druga część pytań.
 
 ## Warto wiedzieć - 2016/02/25
 
@@ -1123,9 +1123,9 @@
 
 * https://github.com/loverajoel/jstips - Codziennie nowa ciekawostka ze świata JSa!
 * https://github.com/flosse/sloc - Policz sobie liczbę linijek Twojego kodu!
-* http://x-team.com/2015/02/es5-object-defineproperty-method/ - Czy każdy zna `Object.defineProperty()`?
+* https://web.archive.org/web/20160520051429/http://x-team.com/2015/02/es5-object-defineproperty-method/ - Czy każdy zna `Object.defineProperty()`?
 * http://singerxt.github.io/LightLazyLoader/ - Przyjemna biblioteka do lazy loading obrazków.
-* https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support - Koniec `IE 7,8,9`? - Microsoft przestaje wspierać.
+* https://web.archive.org/web/20190624075120/https://www.microsoft.com/en-us/WindowsForBusiness/End-of-IE-support - Koniec `IE 7,8,9`? - Microsoft przestaje wspierać.
 
 --------------------------------------------------------------------------------
 
@@ -1136,11 +1136,11 @@
 ## Warto wiedzieć - 2015/12/31
 
 * https://github.com/tj/git-extras/blob/master/Commands.md#git-obliterate - Wrzuciłeś plik z hasłami do repozytorium? Nie martw się!
-* https://mohebifar.github.io/xto6/ - Kompilacja starej składni (ES5) do nowej (ES6) w prosty sposób.
-* http://tagtree.io/es7-async-await - Asynchroniczny kod pisany w sposób synchroniczny. Wszystko dzięki ES7
+* https://github.com/lebab/lebab - Kompilacja starej składni (ES5) do nowej (ES6) w prosty sposób.
+* https://web.archive.org/web/20170710063541/http://tagtree.io/es7-async-await - Asynchroniczny kod pisany w sposób synchroniczny. Wszystko dzięki ES7
 * https://github.com/mikeflynn/egg.js - Easter Eggs na życzenie
 * http://brianium.github.io/watermarkjs/ - Znaki wodne na obrazkach
-* https://github.com/yangmillstheory/chunkify - Odblokuj główny wątek, czyli asynchroniczne pętle
+* https://web.archive.org/web/20180611150322/https://github.com/yangmillstheory/chunkify - Odblokuj główny wątek, czyli asynchroniczne pętle
 
 ## Warto wiedzieć - 2015/12/24
 
@@ -1179,10 +1179,10 @@
 
 ## Warto wiedzieć - 2015/11/05
 
-* http://bd90.pl/react-pierwsze-kroki-part-1/ - Jak zacząć pisać w React.js?
+* https://web.archive.org/web/20160530015813/http://bd90.pl/react-pierwsze-kroki-part-1/ - Jak zacząć pisać w React.js?
 * https://medium.com/@housecor/12-rules-for-professional-javascript-in-2015-f158e7d3f0fc - 12 zasad pisania w JS.
 * http://jakejs.com/ - Jeden z pierwszych managerów do budowania aplikacji w Node.js
-* http://blog.153.io/Elessar/ - Draggable multiple range sliders
+* https://web.archive.org/web/20161205185230/http://blog.153.io/Elessar/ - Draggable multiple range sliders
 * https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills - Szukasz polyfilla? Zacznij od tej strony.
 
 ## Warto wiedzieć - 2015/10/29
@@ -1194,19 +1194,19 @@
 
 ## Warto wiedzieć - 2015/10/22
 
-* http://javascriptplayground.com/blog/2015/03/node-command-line-tool/ - Jak stworzyć „polecenie terminalowe” w Node.js?
+* https://web.archive.org/web/20170609034944/http://javascriptplayground.com/blog/2015/03/node-command-line-tool/ - Jak stworzyć „polecenie terminalowe” w Node.js?
 * http://ng-inspector.org/ - Inspektor do aplikacji napisanych z użyciem Angular.js
 * https://github.com/sgentle/caniuse-cmd - Can I Use za pomocą jednego polecenia, nie wychodząc z terminala!
 * http://www.mattermost.org/ - Wersja open source znanego komunikatora Slack
 
 ## Warto wiedzieć - 2015/10/15
 
-* http://wimi5.com/ - Tworzenie gier w HTML online?
+* https://web.archive.org/web/20180102100307/http://wimi5.com/ - Tworzenie gier w HTML online?
 * https://github.com/connors/photon - Piszesz aplikacje desktopowe w Electronie? Jeśli tak to Photon jest dla Ciebie!
 
 ## Warto wiedzieć - 2015/10/08
 
-* http://blog.gdgpoland.org/2014/04/techniki-uwierzytelniania-w-aplikacjach.html - Kilka Angularowych porad.
+* https://web.archive.org/web/20171214162704/http://blog.gdgpoland.org/2014/04/techniki-uwierzytelniania-w-aplikacjach.html - Kilka Angularowych porad.
 * http://www.jsgraphs.com/ - Dynamiczne wykresy w JavaScript.
 * https://medium.com/@bluepnume/sane-scalable-angular-apps-are-tricky-but-not-impossible-lessons-learned-from-paypal-checkout-c5320558d4ef  - Zbiór dobrych praktyk angularowych od PayPala.
 * https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings - Zrób porządek z końcami linii w projekt
@@ -1228,17 +1228,17 @@
 
 ## Warto wiedzieć - 2015/09/17
 
-* http://warsawjs.com/event-13/talk-debugging-javascript-not-only-for-beginners.html - WarsawJS Meetup #13: Debugging JavaScript not only for beginners
-* http://warsawjs.com/event-13/talk-my-10-days-with-phaserjs.html - WarsawJS Meetup #13: My 10 days with Phaser.js
+* https://web.archive.org/web/20160619004005/http://warsawjs.com/event-13/talk-debugging-javascript-not-only-for-beginners.html - WarsawJS Meetup #13: Debugging JavaScript not only for beginners
+* https://web.archive.org/web/20160619000215/http://warsawjs.com/event-13/talk-my-10-days-with-phaserjs.html - WarsawJS Meetup #13: My 10 days with Phaser.js
 * http://shields.io/ - Odznaki dla Twojego projektu na GitHub
 * https://www.talater.com/upup/ - Tryb offline Twojej strony? Proszę bardzo!
 * http://www.w3schools.com/charsets/ref_utf_arrows.asp - Wszystkie strzałki które utworzysz korzystając z encji HTML
 
 ## Warto wiedzieć - 2015/09/10
 
-* https://github.com/blog/2019-how-to-undo-almost-anything-with-git - GitHub podpowiada jak można wycofać swoje zmiany w Git na kilka sposobów.
+* https://github.blog/open-source/git/how-to-undo-almost-anything-with-git/ - GitHub podpowiada jak można wycofać swoje zmiany w Git na kilka sposobów.
 * https://github.com/PolicyStat/combokeys - Skróty klawiaturowe w Twojej aplikacji?
-* http://bd90.pl/edycja-tagow-w-git-cie/ - Jak poradzić sobie z edycją tagów w Git?
+* https://web.archive.org/web/20160801212334/http://bd90.pl/edycja-tagow-w-git-cie/ - Jak poradzić sobie z edycją tagów w Git?
 
 ## Warto wiedzieć - 2015/09/03
 
@@ -1250,8 +1250,8 @@
 
 * http://piecioshka.github.io/slides-angularjs-q-and-a/ - Prezentacja jednego z organizatorów WarsawJS nt. AngularJS
 * http://helion.pl/angularpierwszekroki.phtml - Kilka filmów nt. możliwości AngularJS
-* http://www.superdesk.org/en/site/news/46/AngularJS-performance-tips.htm - Wskazówki jak przyspieszyć aplikację napisaną w AngularJS
-* http://bahmutov.calepin.co/improving-angular-web-app-performance-example.html - Kolejna porcja optymalizacji
+* https://web.archive.org/web/20151104195952/http://www.superdesk.org/en/site/news/46/AngularJS-performance-tips.htm - Wskazówki jak przyspieszyć aplikację napisaną w AngularJS
+* https://web.archive.org/web/20160304041957/http://bahmutov.calepin.co/improving-angular-web-app-performance-example.html - Kolejna porcja optymalizacji
 
 ## Warto wiedzieć - 2015/08/20 - Books
 
@@ -1271,10 +1271,10 @@
 
 ## Warto wiedzieć - 2015/08/06
 
-* https://scotch.io/tutorials/angularjs-seo-with-prerender-io - "Pozycjonowanie SPA, czyli nie skazuj się na drugą stronę Googla" - Poleca prelegent WarsawJS - Arek Kalbarczyk
-* http://ecmascript6.pl/articles/ - Nowa porcja artykułów nt. ECMAScript 6
-* http://becausejavascript.com/node-js-process-nexttick-vs-setimmediate/ - Node.js: setImmediate vs process.nextTick
-* http://www.christianalfoni.com/articles/2014_12_13_Webpack-and-react-is-awesome - Webpack + React
+* https://web.archive.org/web/20210108180718/https://scotch.io/tutorials/angularjs-seo-with-prerender-io - "Pozycjonowanie SPA, czyli nie skazuj się na drugą stronę Googla" - Poleca prelegent WarsawJS - Arek Kalbarczyk
+* https://web.archive.org/web/20160401060648/http://ecmascript6.pl/articles/ - Nowa porcja artykułów nt. ECMAScript 6
+* https://web.archive.org/web/20180131225951/http://becausejavascript.com/node-js-process-nexttick-vs-setimmediate/ - Node.js: setImmediate vs process.nextTick
+* https://web.archive.org/web/20170930000738/http://www.christianalfoni.com/articles/2014_12_13_Webpack-and-react-is-awesome - Webpack + React
 * https://github.com/notwaldorf/emoji-translate - Tłumaczenie angielskich wyrazów na emotikony.
 
 ## Warto wiedzieć - 2015/07/30
@@ -1288,7 +1288,7 @@
 
 * https://github.com/zloirock/core-js - Polyfille do ES5, ES6 i ES7
 * https://www.reindex.io/blog/you-might-not-need-underscore/ - Czas zrezygnować z Underscore.js …
-* http://github.hubspot.com/shepherd/docs/welcome/ - Samouczek na Twojej stronie? Jakie to proste.
+* https://www.shepherdjs.dev/ - Samouczek na Twojej stronie? Jakie to proste.
 * https://github.com/karan/Projects - Zacznij naukę JavaScript od zrobienia listy przykładowych zadań.
 * http://basarat.gitbooks.io/typescript/ - Książka (ebook) dotycząca TypeScript autorstwa Basarat Ali Syed
 * http://html5doctor.com/the-figure-figcaption-elements/ - Cała prawda o `<figure>` oraz `<figcaption>`
@@ -1298,7 +1298,7 @@
 * https://www.youtube.com/watch?v=d5_6yHixpsQ - Optymalizacja aplikacji - poziom `master`
 * https://www.javascript.com/ - Jak zacząć swoją przygodę z JavaScript dzięki CodeSchool.
 * http://www.treasurearena.com/ - Gra webowa napisana w JavaScript ze świetną grafiką
-* https://sitthetest.com/tests - Przetestuj swoje umiejętności!
+* https://web.archive.org/web/20170910052152/https://sitthetest.com/tests - Przetestuj swoje umiejętności!
 * https://www.livecoding.tv/livestreams/ - Kodowanie na ekranie!
 * https://github.com/gilbarbara/logos - Znajdź logo dla Twojego narzędzia developerskiego
 
@@ -1321,9 +1321,9 @@
 
 * http://wtfjs.com/ - Lubisz zagadki? Rozwiąż i te kryjące się w zakamarkach JS-a!
 * http://css4-selectors.com/browser-selector-test/ - Zobacz jakie jest wsparcie CSS Level X w Twojej przeglądarce.
-* http://peerigon.github.io/presentations/2014-07-09-MNUG-webpack/ - Ciekawa prezentacja dot. webpack-a
+* https://web.archive.org/web/20151001162038/http://peerigon.github.io/presentations/2014-07-09-MNUG-webpack/ - Ciekawa prezentacja dot. webpack-a
 * https://github.com/diafygi/webrtc-ips - Jak pobrać adres IP w JavaScript?
-* http://www.simevidas.com/2015/05/10/Blowing-up-pixel-art-on-the-Web.html - Podoba Ci się pikseloza na stronach lub w grach? Jeśli tak, to zobacz koniecznie taki efekt w #css4
+* https://web.archive.org/web/20170116140328/http://www.simevidas.com/2015/05/10/Blowing-up-pixel-art-on-the-Web.html - Podoba Ci się pikseloza na stronach lub w grach? Jeśli tak, to zobacz koniecznie taki efekt w #css4
 
 ## Warto wiedzieć - 2015/06/18 - AngularJS
 
@@ -1344,17 +1344,17 @@
 * http://reapp.io/ - Jeśli zależy Ci na większej customizacji mobilnych aplikacji to użyj Reapp (Rect + ES6 + Webpack)
 * https://github.com/hughsk/browser-menu - Proste terminalowe menu. Łatwe do wykorzystania w Twojej mini aplikacji.
 * http://t4t5.github.io/sweetalert/ - Od teraz Twoje alerty nie będą straszyć użytkownika.
-* http://qrohlf.com/trianglify/ - Jakże modne teraz trójkąty możesz mieć w kilka sekund we własnym projekcie!
+* https://trianglify.io/ - Jakże modne teraz trójkąty możesz mieć w kilka sekund we własnym projekcie!
 * https://www.nativescript.org/ - Zbuduj `prawdziwie` natywną aplikację w JavaScript
 
 ## Warto wiedzieć - 2015/05/28 - Webpack
 
-* http://webpack.github.io/docs/tutorials/getting-started/ - Jak zacząć żyć z Webpackiem.
+* https://webpack.js.org/guides/getting-started/ - Jak zacząć żyć z Webpackiem.
 * https://github.com/petehunt/webpack-howto - Przystępny poradnik jak użyć Webpacka.
 * https://www.youtube.com/watch?v=VkTCL6Nqm6Y - Świetna prezentacja Lead Developera Instagrama.
 * https://github.com/babel/babel-loader - Ładowanie plików ES6 do Webpacka.
 * https://github.com/jtangelder/sass-loader - Ładowanie plików *.scss lub *.sass do Webpacka.
-* https://github.com/piecioshka/test-webpack - Przykładowa aplikacja w oparciu o ES6 (+ Source Maps) + SASS.
+* https://web.archive.org/web/20180611023023/https://github.com/piecioshka/test-webpack - Przykładowa aplikacja w oparciu o ES6 (+ Source Maps) + SASS.
 
 ## Warto wiedzieć - 2015/05/21
 
@@ -1365,7 +1365,7 @@
 * https://github.com/toddmotto/angularjs-styleguide - Zasady składni w projekcie z AngularJS
 * https://github.com/Keyamoon/IcoMoon-Free - Czym, że byłby layout bez ładnych ikonek?
 * https://github.com/redradix/posters - Lista posterów dla najpopularniejszych technologii i języków
-* http://maximilianschmitt.me/posts/gulp-js-tutorial-sass-browserify-jade/ - Wideo tutoriale nt. Gulp-a
+* https://web.archive.org/web/20200806064301/http://maximilianschmitt.me/posts/gulp-js-tutorial-sass-browserify-jade/ - Wideo tutoriale nt. Gulp-a
 * https://github.com/flatiron/director - Routing w Twojej aplikacji jest zapewniony dzięki `director`.
 * http://browserhacks.com/ - I haki trzeba znać!
 * https://www.destroyallsoftware.com/talks/wat - Chwila rozluźnienia przy prezentacji nt. dziwnych zachowań Ruby oraz JavaScript
@@ -1375,7 +1375,7 @@
 * http://hexo.io/ - Narzędzie do budowy aplikacji w stylu blogowym
 * http://satyr.github.io/coco/ - Ciekawy dialekt CoffeeScript-a
 * http://angular-formly.com/ - Formularze w Angular? Tylko o tym marze!
-* http://ecmascript6.pl/ - Zbiór linków dotyczących najnowszej specyfikacji ECMAScript 6
+* https://web.archive.org/web/20160401060405/http://ecmascript6.pl/ - Zbiór linków dotyczących najnowszej specyfikacji ECMAScript 6
 * https://mgechev.github.io/angularjs-in-patterns/ - Wzorce w AngularJS
 
 ## Warto wiedzieć - 2015/05/07
@@ -1395,7 +1395,7 @@
 ## Warto wiedzieć - 2015/04/23
 
 * https://github.com/gmarty/DVD.js - Odtwarzanie płyt DVD za pomocą JavaScript? Da się.
-* https://egghead.io/series/react-native-fundamentals - Poznaj React.js oglądając kilku-minutowe prezentacje.
+* https://web.archive.org/web/20160411033126/https://egghead.io/series/react-native-fundamentals - Poznaj React.js oglądając kilku-minutowe prezentacje.
 * http://howtocenterincss.com/ - Wizard pomocny w centrowaniu w pionie i poziomie
 * http://codepen.io/joewalnes/pen/NPMEwO - Google Suggest jako rozwiązanie natywne? Proszę bardzo!
 
@@ -1435,9 +1435,9 @@
 
 * http://martinfowler.com/articles/asyncJS.html - Artykuł o testowaniu asynchroniczny w JS (Martin Folwer - tak to ten z gangu czworga)
 * http://dailyjs.com/2013/02/14/backbone-tutorial-12/ - Mockowanie w testach z użyciem SinonJS i Backbone.js
-* http://www.elijahmanor.com/unit-test-like-a-secret-agent-with-sinon-js/ - Ciekawy artykuł o testowaniu (Elijah Manor)
+* https://web.archive.org/web/20200708062645/http://www.elijahmanor.com/unit-test-like-a-secret-agent-with-sinon-js/ - Ciekawy artykuł o testowaniu (Elijah Manor)
 * http://derickbailey.com/2014/04/23/mock-objects-in-nodejs-tests-with-jasmine-spies/ - Tworzenie imitacji (mock) w JasmineJS
-* https://facebook.github.io/jest/ - Przyjemna biblioteką do tworzenie testów (jednostkowych i integracyjnych).
+* https://jestjs.io/ - Przyjemna biblioteką do tworzenie testów (jednostkowych i integracyjnych).
 * https://github.com/wallabyjs/public - Continuous integration serwer dla naszych testów jednostkowych w WebStorm.
 
 ## Warto wiedzieć - 2015/02/19 - React.js
@@ -1452,7 +1452,7 @@
 * https://github.com/mathiasbynens/mothereff.in - Wiele ciekawych narzędzi by Mathias Bynens
 * http://espy.github.io/ubersicht/#warsawjs - Jeśli jesteście ciekawi, co porabia załoga WarsawJS. Wystarczy zmienić nazwę po hashu, aby zobaczyć co dzieje się w innych teamach.
 * https://github.com/bestiejs/platform.js - Rozpoznaj platformę na której jesteś!
-* http://www.2ality.com/2015/02/es6-scoping.html - Treściwe podsumowanie widoczności zmiennych w ES6 by dr. Axel R.
+* https://web.archive.org/web/20180114205623/http://www.2ality.com/2015/02/es6-scoping.html - Treściwe podsumowanie widoczności zmiennych w ES6 by dr. Axel R.
 
 ## Warto wiedzieć - 2015/02/05
 
@@ -1460,17 +1460,17 @@
 * https://vimeo.com/117995294 - Ludzka strona Front-endu w Polsce.
 * http://int3.github.io/metajs/ - Jak działa Twój kod? Zobacz sam.
 * http://www.smart.biz.pl/techblog/budujmy-szybkie-front-endy - "Budujmy szybkie Front-endy"
-* http://blog.qbaka.com/post/81596992555/getting-maximum-from-javascript-error-tracking - I to się nazywa podejście do analizy błędów w JS
+* https://web.archive.org/web/20170806150019/http://blog.qbaka.com/post/81596992555/getting-maximum-from-javascript-error-tracking - I to się nazywa podejście do analizy błędów w JS
 * https://errorception.com/ - Konkurencja dla Qbaka
-* https://musculahq.appspot.com/ - Kolejna konkurencja dla Errorception.
+* https://web.archive.org/web/20180224030342/https://musculahq.appspot.com/ - Kolejna konkurencja dla Errorception.
 * http://dalekjs.com/ - Potrzebujesz narzędzia do testowania UI? DalekJS Ci w tym pomoże.
 
 ## Warto wiedzieć - 2015/01/29
 
 * https://github.com/mgonto/restangular - Zarządzanie REST-em w sposób piękny. Dla Angular-a.
-* http://html5-demos.appspot.com/static/webcomponents/index.html - Rewelacyjna prezentacja nt. Web Components
-* http://invrse.co/phaser-cheatsheet/ - Pomocna lista kluczowych zabiegów podczas tworzenia gry w Phaser.js
-* http://flowtype.org/ - Jeśli komuś brakuje statycznego typowania w JavaScript
+* https://web.archive.org/web/20180104002941/http://html5-demos.appspot.com/static/webcomponents/index.html - Rewelacyjna prezentacja nt. Web Components
+* https://web.archive.org/web/20150217220739/http://invrse.co/phaser-cheatsheet/ - Pomocna lista kluczowych zabiegów podczas tworzenia gry w Phaser.js
+* https://flow.org/ - Jeśli komuś brakuje statycznego typowania w JavaScript
 
 ## Warto wiedzieć - 2015/01/22 - WarsawJS Meetup #5
 
@@ -1531,7 +1531,7 @@
 
 * http://addyosmani.com/largescalejavascript/ - Jak sobie poradzić z dużymi aplikacjami w JavaScript?
 * https://help.github.com/articles/closing-issues-via-commit-messages/ - Magia GitHub-a: Zamknij issue nowym commitem.
-* https://github.com/wellsriley/YosemiteSanFranciscoFont - Najnowszy font Apple-a.
+* https://web.archive.org/web/20150315104926/https://github.com/wellsriley/YosemiteSanFranciscoFont - Najnowszy font Apple-a.
 
 ## Warto wiedzieć - 2014/11/13
 
@@ -1541,20 +1541,20 @@
 
 ## Warto wiedzieć - 2014/11/06
 
-* http://javascript-puzzlers.herokuapp.com - TEST: Sprawdź się! 41 pytań z czystego JS! Mój wynik to 15.
+* https://web.archive.org/web/20171231133834/http://javascript-puzzlers.herokuapp.com - TEST: Sprawdź się! 41 pytań z czystego JS! Mój wynik to 15.
 * http://games.usvsth3m.com/javascript-under-pressure/ - Uważasz się za szybkiego kodera? Przetestuj swoje skille ;)
 * http://www.hitbox.tv/video/268942 - AngularJS Review
 * https://github.com/philc/vimium - Dla fanów VIM (do których się zaliczam)
 
 ## Warto wiedzieć - 2014/11/03 - WarsawJS Meetup #2
 
-* https://slides.com/tkoomzaaskz/what-if-we-don-t-have-api - Tomasz Ducin - What if we don't have API?
+* https://web.archive.org/web/20150111070252/https://slides.com/tkoomzaaskz/what-if-we-don-t-have-api - Tomasz Ducin - What if we don't have API?
 * https://www.youtube.com/watch?v=QJZtl6vZHvc (wideo)
-* https://tuhaj.github.io/warsawjs-presentation-template/ - Piotr Zientara - First steps with Ember CLI
+* Piotr Zientara - First steps with Ember CLI _(strona już nie istnieje)_
 * https://www.youtube.com/watch?v=9XnNkGXnLX4 (wideo)
 * https://dancio.github.io/warsawjs-oauth-in-js/ - Daniel Kopka - oAuth in JS
 * https://www.youtube.com/watch?v=RyOiUpNSHxo (wideo)
-* https://arimeq.github.com/WarsawJS-MultiScreen - Paweł Pruszkowski - Samsung MultiScreen: let your mobile talk to your TV!
+* https://arimeq.github.io/WarsawJS-MultiScreen/ - Paweł Pruszkowski - Samsung MultiScreen: let your mobile talk to your TV!
 * https://www.youtube.com/watch?v=26T7jX9zpDI (wideo)
 
 ## Warto wiedzieć - 2014/10/23
@@ -1586,7 +1586,7 @@
 
 ## Warto wiedzieć - 2014/10/03 - Gry czas!
 
-* http://codefights.com/ - Gdy ktoś się nudzi ;)
+* https://codesignal.com/ - Gdy ktoś się nudzi ;)
 * http://www.codewars.com/?language=javascript - Gra dla debugging master-ów.
 * http://ctf.uw-team.org/ - Security Game by Unknow. Gra z cyklu: pokonaj webmastera!
 * https://www.youtube.com/watch?v=ONEctd3l3Lk - WarsawJS Meetup #1: Adam Babik: The Future Of JavaScript
@@ -1605,7 +1605,7 @@
 ## Warto wiedzieć - 2014/09/18 - WarsawJS Meetup #1
 
 * http://chrmod.github.io/talk-warsawjs-intro/ - WarsawJS Meetup #1 - Intro
-* http://blog.jsness.com/the-future-of-javascript/ - The Future Of JavaScript
+* The Future Of JavaScript _(strona już nie istnieje)_
 * http://chrmod.github.io/talk-emberjs-for-multipage-applications/ - Ember.js for multipage applications
 * http://marcin93.github.io/WarsawJS_201409 - Commercial OpenStreetMap implementation
 * https://piecioshka.github.io/slides-first-app-on-samsung-smart-tv/ - First app on Samsung Smart TV
@@ -1616,7 +1616,7 @@
 
 ## Warto wiedzieć - 2014/09/11
 
-* http://gulpfiction.divshot.io/ - Tworzenie zadań do Gulpa za pomocą myszki!
+* https://web.archive.org/web/20140426202453/http://gulpfiction.divshot.io/ - Tworzenie zadań do Gulpa za pomocą myszki!
 * https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript - Czyżby to koniec?
 * http://www.meetup.com/WarsawJS/ - WarsawJS - Mówimy o JavaScript (co miesiąc).
 
@@ -1629,13 +1629,13 @@
 ## Warto wiedzieć - 2014/08/28
 
 * https://github.com/rogerwang/node-webkit - Chcesz pisać aplikacje desktopowe w JavaScript? Be my guest.
-* https://www.youtube.com/user/MrNodehead/videos - Tutorial do node-webkit. Pan przyjemnie opowiada na 6 screencastach o podstawach.
+* Tutorial do node-webkit. Pan przyjemnie opowiada na 6 screencastach o podstawach. _(strona już nie istnieje)_
 * http://www.slideshare.net/paulbjensen/desktop-apps-with-node-webkit - Prezentacja o node-webkit
 * https://github.com/zcbenz/nw-sample-apps - Przykładowe aplikacje oparte o nw.
 
 ## Warto wiedzieć - 2014/08/22
 
-* http://linkedin.github.io/dustjs/ - Asynchroniczne template-y (Powered by LinkedIn)
+* https://github.com/linkedin/dustjs - Asynchroniczne template-y (Powered by LinkedIn)
 * https://github.com/visionmedia/git-extras - Nie chcesz wklepywać długich poleceń gitowych? Skorzystaj z `git-extras`, a życie stanie się łatwiejsze.
 * http://yeoman.io/ - Kolejny nowy projekt? Ale masz już dość tworzyć kolejny raz strukturę katalogów oraz ściągać biblioteki / zależności ? Skorzystaj z tego `kit`a.
 
@@ -1650,13 +1650,13 @@
 
 ## Warto wiedzieć - 2014/08/07 - AngularJS
 
-* http://blog.jhades.org/the-java-origins-of-angular-js-angular-vs-jsf-vs-gwt/ - Na początek troszeczkę historii Angulara
+* https://web.archive.org/web/20140716233204/http://blog.jhades.org/the-java-origins-of-angular-js-angular-vs-jsf-vs-gwt/ - Na początek troszeczkę historii Angulara
 * http://www.thinkster.io/ - First online AngularJS tutorial
 * https://egghead.io/ - E-learning platform with AngularJS
 * https://www.ng-book.com/p/The-Digest-Loop-and-apply/ - Digest loop
 * http://blog.bguiz.com/post/57373805814/accessors-vs-dirty-checking-in-javascript-frameworks/ - Dirty checking
 * http://devmeetings.pl/pages/angularwrzesien - Istnieje jeszcze możliwość rejestracji
-* http://xplatform.org/ - no i na koniec darmowe e-szkolenie (bardziej wykład)
+* https://web.archive.org/web/20141223010551/http://xplatform.org/ - no i na koniec darmowe e-szkolenie (bardziej wykład)
 
 Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 
@@ -1674,9 +1674,9 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 ## Warto wiedzieć - 2014/07/24
 
 * https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events
-* http://www.thecssninja.com/javascript/pointer-events-60fps - 60fps scrolling using pointer-events: none
-* http://www.thecssninja.com/javascript/follow-up-60fps-scroll
-* http://wilsonpage.co.uk/preventing-layout-thrashing/ - Preventing 'layout thrashing'
+* https://web.archive.org/web/20171022184712/http://www.thecssninja.com/javascript/pointer-events-60fps - 60fps scrolling using pointer-events: none
+* https://web.archive.org/web/20161205014008/http://www.thecssninja.com/javascript/follow-up-60fps-scroll
+* https://web.archive.org/web/20180101234153/http://wilsonpage.co.uk/preventing-layout-thrashing/ - Preventing 'layout thrashing'
 
 ## Warto wiedzieć - 2014/07/17
 
@@ -1722,7 +1722,7 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 * https://github.com/mikeedwards/Backbone.DOMStorage - localStorage and sessionStorage adapters for Backbone.js
 * http://addyosmani.github.io/backbone-fundamentals/#backbones-sync-api - Backbone’s Sync API
 * https://www.youtube.com/watch?v=JnMvok0Yks8&list=TL-Fg8h3Ut2vXSABLc7i1RxMYCyp90HDhc - WebStorm - MEAN Stack Walkthrough and Tips
-* https://delicious.com/tag/javascript - Hash tag about `javascript`. Bardzo dobra aplikacja w oparciu o Backbone.js
+* https://web.archive.org/web/20160410003014/https://delicious.com/tag/javascript - Hash tag about `javascript`. Bardzo dobra aplikacja w oparciu o Backbone.js
 * http://socket.io/blog/introducing-socket-io-1-0/ - Introducing Socket.IO 1.0
 * http://weplay.io/ - Gra Pokemon (rodem z Gameboy) z wykorzystaniem Socket.IO
 * https://alf.nu/RegexGolf - Rozgrzewka dla umysłu
@@ -1731,7 +1731,7 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 
 * http://youmightnotneedjquery.com/ - YOU MIGHT NOT NEED JQUERY
 * https://github.com/Maluen/Backbone-Debugger - Chrome plugin helps working with Backbone.js
-* http://test-backbone-debugger.jsninja.pl/ - Moje testy w/w pluginu.
+* Moje testy w/w pluginu. _(strona już nie istnieje)_
 * http://devmeetings.pl/pages/angularwrzesien - Angular.js we wrześniu!!
 
 ## Warto wiedzieć - 2014/05/30 - Git Workflow
@@ -1743,14 +1743,14 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 ## Warto wiedzieć - 2014/05/22 - Angular
 
 * http://www.webdesignerdepot.com/2013/04/an-introduction-to-angularjs/ - An introduction to AngularJS
-* https://gist.github.com/brockangelo/11260515 - WebStorm AngularJS Webinar
+* WebStorm AngularJS Webinar _(strona już nie istnieje)_
 * https://www.youtube.com/watch?v=M1t4-rSG5Ts - WebStorm 8: Mastering AngularJS, spy-js, Grunt, and Multi-Selection Workflows
 
 ## Warto wiedzieć - 2014/05/15
 
 * https://www.youtube.com/watch?v=Lsg84NtJbmI - [MOVIE] So, You Want to be a Front-End Engineer
 * http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/ - The Runtime Performance Checklist
-* http://it.pwn.pl/Download - IT.PWN.PL :: Download
+* https://web.archive.org/web/20171230105235/http://it.pwn.pl/Download - IT.PWN.PL :: Download
 * http://webapplog.com/express-js-4-node-js-and-mongodb-rest-api-tutorial/ - Express.js 4, Node.js and MongoDB REST API Tutorial
 * https://developers.google.com/web/fundamentals/ - Web Fundamentals
 * http://updates.html5rocks.com/2012/05/requestAnimationFrame-API-now-with-sub-millisecond-precision - requestAnimationFrame API: now with sub-millisecond precision
@@ -1760,8 +1760,8 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 * https://piecioshka.pl/blog/2014/04/18/backbonejs-problem-z-unikalnymi-wlasciwosciami-obiektowymi.html - Backbone: problem z unikalnymi właściwościami obiektowymi
 * http://ckeditor.com/tmp/4.4.0/widget-styles.html - CKEditor 4.4.0
 * http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/ - How Browsers Work: Behind the scenes of modern web browsers
-* http://www.100percentjs.com/best-way-debug-node-js/ - How to debug Node.js? What is the best way to debug Node.js?
-* http://loremangular.com/ - Lorem Ipsum (the Angular Way)
+* https://web.archive.org/web/20250911125755/http://www.100percentjs.com/best-way-debug-node-js/ - How to debug Node.js? What is the best way to debug Node.js?
+* Lorem Ipsum (the Angular Way) _(strona już nie istnieje)_
 * https://github.com/jessehorne/unstickify.js - Simple script that makes all elements on a webpage draggable.
 
 ## Warto wiedzieć - 2014/04/10
@@ -1769,11 +1769,11 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 * http://zaufanatrzeciastrona.pl/post/ogladanie-filmow-sasiada-czyli-ukryte-funkcje-telewizorow-philipsa/ - Philips i jego "otwarte oprogramowanie"
 * https://github.com/addyosmani/starter - Szkielet aplikacji typu ‚starter’
 * http://www.cyfrowypolsat.pl/praca/nasze-wartosci.cp - Nasze wartości
-* https://github.com/Balamir/smartTV - Konkurencyjna aplikacja Smart TV Alliance
+* Konkurencyjna aplikacja Smart TV Alliance _(strona już nie istnieje)_
 
 ## Warto wiedzieć - 2014/03/02
 
-* http://fredsarmento.me/frontend-tools/ - Front-end Tools
+* https://web.archive.org/web/20171221232002/http://fredsarmento.me/frontend-tools/ - Front-end Tools
 * https://github.com/umdjs/umd - Universal Module Definition
 * https://github.com/gulpjs/gulp - Gulp najlepszy task runner (lepszy niż Grunt)
 
@@ -1790,12 +1790,12 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 ## Warto wiedzieć - 2014/02/15
 
 * https://wiki.mozilla.org/WebAPI - Co to jest WebAPI i jakie są jego możliwości
-* http://wrug-ssh.alx.pl/ - Interesująca prezentacja o SSH
+* Interesująca prezentacja o SSH _(strona już nie istnieje)_
 * http://ianstormtaylor.com/break-apart-your-backbonejs-render-methods/ - Break Apart Your Backbone.js Render Methods
 * http://ricostacruz.com/backbone-patterns/ - Backbone patterns
 * https://github.com/pwhisenhunt/Backbonejs-Router-Title-Helper - Backbone.js Router Title Helper
 * http://msdn.microsoft.com/pl-pl/library/test-driven-development.aspx - Ciekawe podejście do tworzenia oprogramowania. Bardzo ważny ostatni akapit.
-* http://ozkatz.github.io/avoiding-common-backbonejs-pitfalls.html - Avoiding Common Backbone.js Pitfalls
+* https://web.archive.org/web/20180108102016/http://ozkatz.github.io/avoiding-common-backbonejs-pitfalls.html - Avoiding Common Backbone.js Pitfalls
 
 ## Warto wiedzieć - 2014/02/10
 
@@ -1825,9 +1825,9 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 
 * http://blog.shinetech.com/2013/11/26/backbone-antipatterns/ - Backbone Antipatterns
 * http://backbonerelational.org/ - Backbone-relational.js
-* http://it-ebooks.info/book/1835/ - Mastering Redmine
+* https://web.archive.org/web/20161113014226/http://it-ebooks.info/book/1835/ - Mastering Redmine
 * http://blog.millermedeiros.com/callbacks-promises-signals-and-events/ - Callbacks, Promises, Signals and Events
-* http://www.aaron-powell.com/posts/2014-01-13-functions-that-yield-mutliple-times.html - Functions that yield multiple times
+* https://web.archive.org/web/20161016020046/http://www.aaron-powell.com/posts/2014-01-13-functions-that-yield-mutliple-times.html - Functions that yield multiple times
 * http://www.gitignore.io/ - Service which create custom .gitignore file
 * https://github.com/craftyjs/Crafty - JavaScript Game Engine
 
