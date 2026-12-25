@@ -1760,7 +1760,7 @@ Wyniki lipcowego wrocławskiego DevCamp-u o AngularJS:
 * https://piecioshka.pl/blog/2014/04/18/backbonejs-problem-z-unikalnymi-wlasciwosciami-obiektowymi.html - Backbone: problem z unikalnymi właściwościami obiektowymi
 * http://ckeditor.com/tmp/4.4.0/widget-styles.html - CKEditor 4.4.0
 * http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/ - How Browsers Work: Behind the scenes of modern web browsers
-* https://web.archive.org/web/20250911125755/http://www.100percentjs.com/best-way-debug-node-js/ - How to debug Node.js? What is the best way to debug Node.js?
+* https://web.archive.org/web/20170522211958/http://www.100percentjs.com/best-way-debug-node-js/ - How to debug Node.js? What is the best way to debug Node.js?
 * Lorem Ipsum (the Angular Way) _(strona już nie istnieje)_
 * https://github.com/jessehorne/unstickify.js - Simple script that makes all elements on a webpage draggable.
 
